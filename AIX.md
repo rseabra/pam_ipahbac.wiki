@@ -2,6 +2,8 @@
 
 ## Pre-requirements
 
+You might want to checkout our [releases](https://github.com/rseabra/pam_ipahbac/releases) pages in order to download packages...
+
 ### Certification Authorities
 
 You need to add your required CA's in PEM encoding for the OpenLDAP based components (like sudo, and not we couldn't get sudo_ids to work), and in DER encoding for gskit and others.
