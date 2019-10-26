@@ -271,6 +271,8 @@ We found the following random error when pam_ipahbac was ran before pam_aix for 
 	
 	Connection closed by aix.server.ip.addr port 22
 
+What was identified was that when this error happened, the AIX server *never* even tried to get the user's information from the LDAP server. When no error hapenned (most of the attempts were sucessful), it did.
+
 This was solved by running pam_aix **before** pam_ipahbac.
 
 Since the actual reason was not identified, nothing prevents this bug from reocurring, maybe a future AIX update can provide better diagnostics information.
